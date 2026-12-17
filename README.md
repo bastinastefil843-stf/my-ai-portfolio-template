@@ -44,7 +44,7 @@ The application helps agriculture officers:
 
 **Technologies:** Python, Streamlit, Pandas, Groq API, GPT-OSS 120B.
 
-**GitHub Repository:** [View Project](4-mini-project/)
+**GitHub Repository:** 4.mini-project
 
 **Live Application:** [Add your Streamlit application link]
 
