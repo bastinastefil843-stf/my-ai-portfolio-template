@@ -2,7 +2,7 @@
 
 **Name:** BASTINA TEFIL J 
 **Course:** T.I.M.E. Generative AI Module  
-**Batch / Year:**  3rd year/2024-28 
+**Batch / Year:** 2024-28/ 3rd year 
 
 ## About Me
 
@@ -25,7 +25,7 @@ I am a Computer Science Engineering student interested in learning new technolog
 |---|---|---|
 | 1 | [day1](day1/) | Hallucination log and tool comparison |
 | 2 | [1-prompt-templates](1-prompt-templates/) | Five best prompts, before-and-after comparison, and score sheet |
-| 3–4 | [2-ai-coding](2-ai-coding/) | AI-generated code, a bug I identified, and the fix |
+| 3 | [2-ai-coding](2-ai-coding/) | AI-generated code, a bug I identified, and the fix |
 | 4 | [3-productivity](3-productivity/) | Summary, professional email, and presentation outline |
 | 5 | [4-mini-project](4-mini-project/) | Crop Yield Advisory Assistant project, source code, dataset, and prompts |
 | 5 | [5-reflection.md](5-reflection.md) | What AI did well, where it failed, and what I learned |
@@ -46,7 +46,7 @@ The application helps agriculture officers:
 
 **GitHub Repository:** 4.mini-project
 
-**Live Application:** [Add your Streamlit application link]
+**Live Application:** https://cropyield123.streamlit.app/
 
 ## Key Learning
 
