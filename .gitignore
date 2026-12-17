@@ -1,0 +1,28 @@
+
+# Python virtual environment
+venv/
+env/
+.venv/
+
+# Environment variables and API keys
+.env
+.env.local
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Streamlit configuration
+.streamlit/secrets.toml
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp
