@@ -1,0 +1,22 @@
+From: accounts@brightsoftware.com
+Subject: Invoice Generated - Payment Pending
+
+Dear Priya,
+
+Your invoice has been generated.
+
+Company Name: Bright Software Solutions
+Customer Name: Priya Sharma
+Invoice Number: INV-1002
+Invoice Date: 16-12-2026
+Due Date: 30-12-2026
+
+Description: Software Subscription
+Billing Amount: ₹8,000
+GST: ₹1,440
+Total Amount: ₹9,440
+
+Payment Status: Unpaid
+Payment Method: Not mentioned
+
+Please complete your payment before the due date.

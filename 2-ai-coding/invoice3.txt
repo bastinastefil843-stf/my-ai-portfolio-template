@@ -1,0 +1,22 @@
+From: finance@techworld.in
+Subject: Payment Received
+
+Dear Rahul,
+
+We have received your payment.
+
+Company Name: Tech World India
+Customer Name: Rahul Kumar
+Invoice Number: TW-203
+Invoice Date: 14-12-2026
+Due Date: 20-12-2026
+
+Description: Laptop Accessories
+Billing Amount: ₹12,500
+GST: ₹2,250
+Total Amount: ₹14,750
+
+Payment Status: Paid
+Payment Method: Bank Transfer
+
+Thank you for your business.

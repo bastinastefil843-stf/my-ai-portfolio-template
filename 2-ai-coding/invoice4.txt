@@ -1,0 +1,22 @@
+From: billing@globalservices.com
+Subject: Overdue Invoice Reminder
+
+Dear Anitha,
+
+This is a reminder regarding your pending invoice.
+
+Company Name: Global Services Pvt Ltd
+Customer Name: Anitha Raj
+Invoice Number: GS-450
+Invoice Date: 01-12-2026
+Due Date: 10-12-2026
+
+Description: Digital Marketing Services
+Billing Amount: ₹20,000
+GST: ₹3,600
+Total Amount: ₹23,600
+
+Payment Status: Overdue
+Payment Method: Not mentioned
+
+Kindly complete the payment immediately.

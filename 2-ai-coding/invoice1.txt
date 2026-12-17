@@ -1,0 +1,22 @@
+From: billing@abctechnologies.com
+Subject: Invoice Payment Confirmation
+
+Dear John,
+
+Thank you for your purchase.
+
+Company Name: ABC Technologies
+Customer Name: John Mathew
+Invoice Number: INV-1001
+Invoice Date: 15-12-2026
+Due Date: 25-12-2026
+
+Description: Website Development Services
+Billing Amount: ₹15,000
+GST: ₹2,700
+Total Amount: ₹17,700
+
+Payment Status: Paid
+Payment Method: UPI
+
+Thank you for choosing ABC Technologies.

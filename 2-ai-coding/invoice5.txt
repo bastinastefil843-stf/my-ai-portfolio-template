@@ -1,0 +1,18 @@
+From: accounts@creativeworks.in
+Subject: Invoice Details
+
+Dear Sneha,
+
+Thank you for working with us.
+
+Company Name: Creative Works
+Customer Name: Sneha Joseph
+Invoice Number: CW-505
+Invoice Date: 17-12-2026
+
+Description: Graphic Design Services
+Billing Amount: ₹5,000
+
+Payment Status: Pending
+
+Please contact us if you have any questions.
